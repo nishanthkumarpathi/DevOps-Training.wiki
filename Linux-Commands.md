@@ -110,3 +110,20 @@ SELinux provides least-privilege access to processes running on the host, preven
 ## history
 
 It shows the history of commands you have issued since the start of the session
+
+`history`
+
+## apt-get
+
+update the package repository
+
+`sudo apt-get update`
+
+install new packages
+
+`sudo apt-get install htop`
+
+upgrade all the existing packages
+
+`sudo apt-get install upgrade`
+
