@@ -1,18 +1,18 @@
 # Important Linux Commands
 
-##cat
+## cat
 
 cat concatenates and prints files
 
 `cat requirements.txt`
 
-##ls
+## ls
 
 ls lists files in a directory
 
 `ls -l myapp`
 
-##tail
+## tail
 
 tail displays the last part of a file
 
@@ -36,37 +36,37 @@ grep searches file patterns.
 
 `cat requirements.txt | grep gcc`
 
-##ps
+## ps
 
 ps shows process status
 
 `ps -ef`
 
-##env
+## env
 
 env allows you to set or print the environment variable
 
 `env`
 
-##top
+## top
 
 top displays and updates sorted process information
 
 `top`
 
-##netstat
+## netstat
 
 netstat shows the network status
 
 `netstat -pantu`
 
- ##lsof
+ ## lsof
 
 lsof lists the open files associated with your application
 
 `lsof`
 
-##df
+## df
 
 df (display free disk space) to troubleshoot disk space issues
 
@@ -79,13 +79,13 @@ retrieve more detailed information about which files use the disk space in a dir
 `du -sh /var/log`
 
 
-##id
+## id
 
 id command to return the user identity
 
 `id`
 
-##chmod
+## chmod
 
 When you run your application binary for the first time on your host, you may receive the error message "permission denied." As seen in the example for ls, you can check the permissions of your application binary.
 
