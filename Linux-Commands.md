@@ -24,7 +24,7 @@ curl transfers a URL. Use this command to test an application's endpoint or conn
 
 `curl -I -s google.com/file.zip`
 
-##jq
+## jq
 
 jq is a fantastic command-line JSON processor
 
@@ -91,4 +91,22 @@ When you run your application binary for the first time on your host, you may re
 
 `chmod +x test.sh`
 
+## nslookup
 
+dig (DNS lookup utility) or nslookup (query Internet name servers) to figure out why the application can't seem to resolve the domainname
+
+`nslookup google.com`
+
+## dig
+
+`dig google.com`
+
+## sestatus
+
+SELinux provides least-privilege access to processes running on the host, preventing potentially malicious processes from accessing important files on the system
+
+`sestatus`
+
+## history
+
+It shows the history of commands you have issued since the start of the session
